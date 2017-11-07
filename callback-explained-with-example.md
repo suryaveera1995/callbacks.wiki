@@ -18,7 +18,7 @@
 
 callback functions:
 
-   In the above example rectangle calculation `rectangleCalculation(5, 4, calculateArea);` is invoking a function called `rectangleCalculation` with options 5,4,`calculateArea`. 
+   In the above example `rectangleCalculation(5, 4, calculateArea);` is invoking a function called `rectangleCalculation` with options 5,4,`calculateArea`. 
   
    In the function `rectangleCalculation` there is a parameter for the callback function i.e `calculateFunction`.
 
